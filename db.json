@@ -1,0 +1,53 @@
+{
+  "users": [
+    {
+      "id": "admin_01",
+      "name": "Admin Quản Trị",
+      "username": "admin",
+      "password": "123",
+      "role": "Quản trị viên",
+      "avatarUrl": "https://ui-avatars.com/api/?name=Admin&background=000&color=fff",
+      "reputation": 9999,
+      "isApproved": true
+    },
+    {
+      "id": "teacher_01",
+      "name": "Cô Giáo Demo",
+      "username": "teacher",
+      "password": "123",
+      "role": "Giáo viên",
+      "avatarUrl": "https://ui-avatars.com/api/?name=Teacher&background=0D8ABC&color=fff",
+      "reputation": 300,
+      "isApproved": true,
+      "subject": "Toán",
+      "workplace": "THPT Demo"
+    },
+    {
+      "id": "student_01",
+      "name": "Học Sinh Demo",
+      "username": "student",
+      "password": "123",
+      "role": "Học sinh",
+      "avatarUrl": "https://ui-avatars.com/api/?name=Student&background=random",
+      "reputation": 100,
+      "isApproved": true,
+      "className": "10.1",
+      "school": "THTH-ĐHSP"
+    },
+    {
+      "id": "user_1765380688711",
+      "name": "hoanghuy",
+      "username": "hoanghuy",
+      "password": "123",
+      "role": "Nhà phát triển",
+      "avatarUrl": "https://ui-avatars.com/api/?name=hoanghuy&background=random",
+      "reputation": 0,
+      "isApproved": true,
+      "jobTitle": ""
+    }
+  ],
+  "announcements": [],
+  "assignments": [],
+  "grades": [],
+  "libraryPosts": []
+}
