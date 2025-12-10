@@ -12,42 +12,43 @@
     },
     {
       "id": "teacher_01",
-      "name": "Cô Giáo Demo",
-      "username": "teacher",
-      "password": "123",
+      "name": "Cô Giáo Toán",
+      "username": "teacher1",
+      "password": "123456",
       "role": "Giáo viên",
-      "avatarUrl": "https://ui-avatars.com/api/?name=Teacher&background=0D8ABC&color=fff",
-      "reputation": 300,
+      "avatarUrl": "https://ui-avatars.com/api/?name=Teacher+1&background=0D8ABC&color=fff",
+      "reputation": 120,
       "isApproved": true,
       "subject": "Toán",
-      "workplace": "THPT Demo"
+      "school": "THPT Demo"
     },
     {
       "id": "student_01",
-      "name": "Học Sinh Demo",
-      "username": "student",
-      "password": "123",
+      "name": "Bạn Học Sinh 10A5",
+      "username": "student1",
+      "password": "123456",
       "role": "Học sinh",
-      "avatarUrl": "https://ui-avatars.com/api/?name=Student&background=random",
-      "reputation": 100,
+      "avatarUrl": "https://ui-avatars.com/api/?name=Student+1&background=FFB300&color=fff",
+      "reputation": 10,
       "isApproved": true,
-      "className": "10.1",
-      "school": "THTH-ĐHSP"
-    },
-    {
-      "id": "user_1765380688711",
-      "name": "hoanghuy",
-      "username": "hoanghuy",
-      "password": "123",
-      "role": "Nhà phát triển",
-      "avatarUrl": "https://ui-avatars.com/api/?name=hoanghuy&background=random",
-      "reputation": 0,
-      "isApproved": true,
-      "jobTitle": ""
+      "className": "10.5",
+      "school": "THPT Demo"
     }
   ],
   "announcements": [],
   "assignments": [],
   "grades": [],
-  "libraryPosts": []
+  "libraryPosts": [],
+  "submissions": [
+    {
+      "id": "sub_1765384924826",
+      "assignmentId": "asm_1765384196592",
+      "studentId": "student_01",
+      "fileName": "bt.png",
+      "mimeType": "image/png",
+      "size": 3001914,
+      "fileUrl": "/uploads/1765384924810-bt.png",
+      "submittedAt": "2025-12-10T16:42:04.826Z"
+    }
+  ]
 }
